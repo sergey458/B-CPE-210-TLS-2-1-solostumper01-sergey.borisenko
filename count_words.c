@@ -32,26 +32,10 @@ int comparator(char **toodi, char **toodi2, int number_words)
 {
     int j = 0;
     int ik[2] = {0, 0};
-        //int i = 0;
-        //int k = 0;
-
-    //int n = 0;
-    //int m = 0;
-    //while (n < number_words) {
-    //    while (toodi2[n][m] != '\0') {
-    //        my_putchar(toodi2[n][m]);
-    //        m++;
-    //    }
-    //    m = 0;
-    //    n++;
-    // }
 
     while (ik[0] < number_words) {
         while (ik[1] < number_words) {
-            //while (j < lower(toodi[ik[0]], toodi2[ik[1]])) {
             comparator2(toodi, toodi2, j, ik);
-            //    j++;
-            //}
             j = 0;
             ik[1]++;
         }
