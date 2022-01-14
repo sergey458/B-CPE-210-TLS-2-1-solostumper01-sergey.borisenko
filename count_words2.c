@@ -13,5 +13,9 @@
 
 int comparator3(char **toodi, char **toodi2, int j, int *ik)
 {
-    return 0;
+    int lock = 0;
+
+    if (toodi[ik[0]][j] != toodi[ik[1]][j])
+        lock = 1;
+    return lock;
 }

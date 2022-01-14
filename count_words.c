@@ -21,11 +21,15 @@ int lower(char *toodi, char *toodi2)
 
 int comparator2(char **toodi, char **toodi2, int j, int *ik)
 {
+    int lock = 0;
+
     while (j < lower(toodi[ik[0]], toodi2[ik[1]])) {
         if (my_strlen(toodi[ik[0]]) == my_strlen(toodi2[ik[1]]))
-            comparator3(toodi, toodi2, j, ik);
+            lock = comparator3(toodi, toodi2, j, ik);
         j++;
     }
+    if (lock == 0);
+        printf("%s", "Corespondace détectée");
 }
 
 int comparator(char **toodi, char **toodi2, int number_words)
